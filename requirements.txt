@@ -1,0 +1,2 @@
+markdown>=3.4,<4
+fonttools>=4.34

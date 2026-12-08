@@ -1,0 +1,113 @@
+/* md2pdf built-in stylesheet.
+ *
+ * This is the default CSS applied when no --css file is provided.  It is
+ * embedded in the package and loaded at runtime; this file is the source of
+ * truth (see md2pdf/css.py).
+ *
+ * Supported properties: color, background-color, font-family, font-size,
+ * font-weight, font-style, text-decoration, text-align, line-height,
+ * white-space, margin/padding (+side variants), border (+side variants),
+ * border-radius, list-style-type.
+ *
+ * Font families: "sans-serif"/"Liberation Sans" (default), "serif" (falls back
+ * to sans), "monospace"/"Liberation Mono" (for code).
+ */
+
+body {
+    font-family: "Liberation Sans", sans-serif;
+    font-size: 11pt;
+    color: #222222;
+    line-height: 1.35;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: #111111;
+    font-weight: bold;
+    line-height: 1.2;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+h1 { font-size: 24pt; margin-top: 20pt; margin-bottom: 12pt; }
+h2 { font-size: 18pt; margin-top: 16pt; margin-bottom: 10pt; }
+h3 { font-size: 14pt; margin-top: 14pt; margin-bottom: 8pt; }
+h4 { font-size: 12pt; margin-top: 12pt; margin-bottom: 6pt; }
+h5 { font-size: 11pt; margin-top: 10pt; margin-bottom: 6pt; }
+h6 { font-size: 10pt; color: #555555; margin-top: 10pt; margin-bottom: 6pt; }
+
+p {
+    margin: 0 0 8pt 0;
+}
+
+a {
+    color: #1a5fb4;
+    text-decoration: underline;
+}
+
+strong { font-weight: bold; }
+em { font-style: italic; }
+del, s, strike { text-decoration: line-through; }
+
+code {
+    font-family: "Liberation Mono", monospace;
+    font-size: 9.5pt;
+    background-color: #f2f2f2;
+    padding: 1pt 3pt;
+    border-radius: 2pt;
+}
+
+pre {
+    font-family: "Liberation Mono", monospace;
+    font-size: 9.5pt;
+    background-color: #f6f6f6;
+    border: 0.6pt solid #dddddd;
+    border-radius: 3pt;
+    padding: 8pt;
+    margin: 0 0 10pt 0;
+    line-height: 1.3;
+}
+pre code {
+    background-color: transparent;
+    padding: 0;
+}
+
+blockquote {
+    margin: 0 0 10pt 0;
+    padding: 6pt 12pt;
+    border-left: 3pt solid #999999;
+    background-color: #fafafa;
+    color: #444444;
+}
+
+ul, ol {
+    margin: 0 0 8pt 0;
+    padding-left: 22pt;
+}
+li {
+    margin-bottom: 2pt;
+}
+ul { list-style-type: disc; }
+ol { list-style-type: decimal; }
+
+table {
+    border-collapse: collapse;
+    margin: 0 0 12pt 0;
+    font-size: 10pt;
+}
+th, td {
+    border: 0.6pt solid #cccccc;
+    padding: 4pt 8pt;
+    text-align: left;
+}
+th {
+    background-color: #eeeeee;
+    font-weight: bold;
+}
+
+hr {
+    border-top: 0.8pt solid #cccccc;
+    margin: 12pt 0;
+}
+
+img {
+    margin: 6pt 0;
+}
